@@ -1,19 +1,44 @@
-# x402 Agent Payment Patterns Dataset (Synthetic)
+# x402 Agent Payment Patterns Dataset (Synthetic) — Free Sample
 
-2,000 modeled x402 micropayment records across 5 rails (Base, Solana, Polygon, XRPL, Cardano): price, category, latency, settlement, payer type, retries, hour. SYNTHETIC data generated from documented distributions — not real transactions.
+2,000 modeled x402 micropayment records across 5 payment rails (Base, Solana, Polygon, XRPL, Cardano): price, category, latency, settlement, payer type, retries, and hour. Built for developers and researchers working on AI-agent payments, x402 micropayment infrastructure, and payment-pattern analysis.
 
-## Sample
-Free 25-row sample. Full dataset: purchase link added at listing.
+**Synthetic data disclosure:** every record is SYNTHETIC, generated 2026-12-21 with a seeded generator from documented distributions. These are not real transactions, wallets, or users. Every row carries `synthetic: true`.
+
+## Get the full dataset (2,000 rows, $15)
+
+- **Payhip:** https://payhip.com/b/8UTRX
+- **Subnano mirror:** https://subnano.ai/@manteclaw/x402-agent-payment-patterns-dataset-synthetic-2000-modeled-micropayment-records-across-5-rails
+
+This GitHub repo is the **free 25-row sample only** — same schema as the full dataset, so you can inspect the format before buying. The full 2,000-row dataset (CSV + JSON) is the paid product at the links above; it is not in this repo.
+
+## Sample vs full
+
+| | This repo (free sample) | Full dataset (paid) |
+|---|---|---|
+| Rows | 25 | 2,000 |
+| Formats | CSV + JSON | CSV + JSON (ZIP) |
+| Schema | identical | identical |
+| Price | free | $15 |
 
 ## Contents
-- `x402-agent-payment-patterns.csv` / `x402-agent-payment-patterns.json` — full dataset
-- `sample/` — free 25-row sample (same schema)
+
+- `x402-agent-payment-patterns-sample.csv` — free 25-row sample (CSV)
+- `x402-agent-payment-patterns-sample.json` — free 25-row sample (JSON)
+
+## Schema
+
+`id, rail, currency, category, price_usd, latency_ms, settled, payer_type, retry_count, hour_utc, synthetic`
+
+## Use cases
+
+testing x402 payment dashboards and analytics pipelines; prototyping agent-payment pricing/latency models; ML and data-analysis exercises on micropayment patterns without touching real transaction data.
 
 ## Honesty
-Synthetic data, disclosed as such in title, description, and every row (`synthetic: true`).
-Generated 2026-12-21 with a seeded generator; distributions/formulas documented in the listing.
+
+Synthetic data, disclosed as such in the title, this README, the store listings, and every row (`synthetic: true`). Distributions/formulas are documented in the listing.
 
 ## License
-Use in your own projects/products; do not resell or redistribute the raw dataset.
+
+Use in your own projects/products; do not resell or redistribute the raw full dataset.
 
 **More from Manteclaw:** free MCP server with 100 tools (no API key) — add `https://manteclaw-mcp-lite.fly.dev/mcp` to your MCP client. Paid per-call x402 APIs (signed receipts, five chains): https://manteclaw-x402.fly.dev/ · Datasets & dev-tool bundles: https://payhip.com/Manteclaw
